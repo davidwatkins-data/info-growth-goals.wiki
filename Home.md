@@ -2,14 +2,14 @@
 ## Objective
 Setting reasonable but challenging goals for scholar academic growth ensures that scholars, teachers, and leaders understand what level of performance is expected by the end of a school year. These growth goals are one component of the Rewarding Teaching Excellence performance pay program at Uplift Education. 
 
-The Data Team created a flexible system to record goals and track progress toward them over the year for every teacher across the network. In some cases, however, changes to rosters will create mismatches between the scholars, tests, or test subjects used to calculate growth goal attainment. We can ensure goal calculations are accurate by having instructors confirm the system is pulling in the correct scholar, test, and subject data for their performance goals.
+The Data Team created a flexible system to record goals and track progress toward them over the year for every teacher across the network. In some cases, however, changes to rosters will create mismatches between the scholars, tests, or test subjects used to calculate growth goal attainment. **We can ensure goal calculations are accurate by having instructors confirm the system is pulling in the correct scholar, test, and subject data for their performance goals.**
 
 This aid will walk you through the process of confirming your growth goal data. Please read through the following questions and answers to ensure you understand some of the complications of this process.
 
 ## Walkthrough
-To verify your goals, make sure the outcomes you specified in your goal form in Section 1 match the posttests, subjects, and/or grade levels displayed in Section 2.
+To verify your goals, make sure the outcomes you specified in your goal form in **Section 1** match the posttests, subjects, and/or grade levels displayed in **Section 2**.
 
-Ensure Section 3 includes all scholars you serve who were in your class as of 10/31/14. Therefore, 10/31/14 is our “snapshot date.” Scholars who arrived after this date, or left before this date, should not be included in Section 3. Instead, they will appear in Section 4.
+Ensure **Section 3** includes all scholars you serve who were in your class as of 10/31/14. Therefore, 10/31/14 is our “snapshot date.” Scholars who arrived after this date, or left before this date, should not be included in **Section 3**. Instead, they will appear in **Section 4**.
 
 ![](https://github.com/davidwatkins-data/info-growth-goals/blob/master/Growth%20Goals%20Dashboard%20Job%20Aid_files/image003.png)
 
