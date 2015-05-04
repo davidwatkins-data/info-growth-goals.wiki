@@ -1,4 +1,4 @@
-# 2014 – 15 GROWTH GOALS DASHBOARD TESTING
+# 2014 – 15 GROWTH GOALS TESTING
 ## Objective
 Setting reasonable but challenging goals for scholar academic growth ensures that scholars, teachers, and leaders understand what level of performance is expected by the end of a school year. These growth goals are one component of the Rewarding Teaching Excellence performance pay program at Uplift Education. 
 
